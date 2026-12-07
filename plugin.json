@@ -1,7 +1,7 @@
 {
   "name": "fun-skills",
   "version": "1.0.0",
-  "description": "Agent skills for authentic hand-drawn sketchnotes (Doodle Architect) and realistic 2D/2.5D architectural interior scenes (Spatial Architect).",
+  "description": "Agent skills for hand-drawn sketchnotes (Doodle Architect), architectural interior scenes (Spatial Architect), and a year-in-review of how you work with Claude Code (Claude Code Crunched).",
   "skills": [
     {
       "name": "doodle-architect",
@@ -12,6 +12,11 @@
       "name": "spatial-architect",
       "path": "skills/spatial-architect/SKILL.md",
       "description": "Build realistic, art-directed SVG interior scenes and 2.5D architectural cross-sections with metric scale and one-point perspective."
+    },
+    {
+      "name": "claude-code-crunched",
+      "path": "skills/claude-code-crunched/SKILL.md",
+      "description": "A local, quirky year-in-review of how you work with Claude Code: catchphrase, biggest day, where it breaks, which of your rules worked, with shareable cards."
     }
   ]
 }
