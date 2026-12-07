@@ -1,4 +1,4 @@
-# Fun Skills: Spatial & Doodle Architects
+# Fun Skills: Spatial & Doodle Architects, and Claude Code Crunched
 
 <p align="left">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
@@ -18,6 +18,7 @@
 - [The Showcase: One Brief, Two Architects](#the-showcase-one-brief-two-architects)
   - [1. Spatial Architect (Kyoto Kissaten)](#1-spatial-architect-kyoto-kissaten)
   - [2. Doodle Architect (Kyoto Kissaten)](#2-doodle-architect-kyoto-kissaten)
+- [Claude Code Crunched](#claude-code-crunched)
 - [How to Install & Use with Your AI Agent](#how-to-install--use-with-your-ai-agent)
   - [Google Antigravity & Gemini CLI](#google-antigravity--gemini-cli)
   - [Claude Code & Claude Desktop](#claude-code--claude-desktop)
@@ -85,6 +86,19 @@ We asked both skills to render the exact same real-world scene:
 
 ---
 
+## Claude Code Crunched
+
+A year-in-review of how **you** work with Claude Code, built from your own local logs. Not tokens and streaks: your catchphrase, your biggest day, the turn from giving orders to asking questions, your most common correction, and which of your saved rules actually worked.
+
+- 8 chapters, one idea per screen, four warm palettes (press `T`)
+- Subagents label your prompts and corrections (Haiku for intent, Sonnet for corrections)
+- Each slide has a **↓ save this card** button: a 1080×1350 PNG with no prompt text or project names
+- Runs locally; nothing is uploaded
+
+Ask Claude Code: *"crunch my Claude Code year"*. Details in [`skills/claude-code-crunched/README.md`](skills/claude-code-crunched/README.md).
+
+---
+
 ## How to Install & Use with Your AI Agent
 
 ### Google Antigravity & Gemini CLI
@@ -98,6 +112,7 @@ git clone https://github.com/surendranb/fun-skills.git ~/skills/fun-skills
 # Symlink into your Antigravity / Gemini skills folder
 ln -s ~/skills/fun-skills/skills/spatial-architect ~/.gemini/antigravity/skills/spatial-architect
 ln -s ~/skills/fun-skills/skills/doodle-architect ~/.gemini/antigravity/skills/doodle-architect
+ln -s ~/skills/fun-skills/skills/claude-code-crunched ~/.gemini/antigravity/skills/claude-code-crunched
 ```
 
 ### Claude Code & Claude Desktop
@@ -149,10 +164,15 @@ fun-skills/
 │   │   ├── references/                      # Mathematical laws (F1–F8, L1–L10) & rubric
 │   │   └── scripts/                         # 52KB eval_scene.py + 31-rule test suite
 │   │
-│   └── doodle-architect/                    # Hand-inked sketchnotes engine
-│       ├── SKILL.md                         # Motor kinematics & wrist bowing prompt
-│       ├── references/                      # Kinematic formulas & watercolor shaders
-│       └── scripts/                         # eval_doodle.py AST evaluator
+│   ├── doodle-architect/                    # Hand-inked sketchnotes engine
+│   │   ├── SKILL.md                         # Motor kinematics & wrist bowing prompt
+│   │   ├── references/                      # Kinematic formulas & watercolor shaders
+│   │   └── scripts/                         # eval_doodle.py AST evaluator
+│   │
+│   └── claude-code-crunched/                # Your year with Claude Code, crunched
+│       ├── SKILL.md                         # 6-step pipeline: extract, label, analyze, render
+│       ├── references/labeling.md           # Subagent labeling prompts
+│       └── scripts/                         # extract, batches, lenses, rules, story (stdlib only)
 │
 └── examples/
     ├── spatial/
